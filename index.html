@@ -447,7 +447,7 @@ footer a{color:var(--ink)}
 <style>
 .wc-back{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,17,15,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
 .wc-back.on{opacity:1;visibility:visible}
-.wc{position:relative;width:min(440px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35);padding:40px 30px 26px;isolation:isolate;transform:translateY(22px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.wc{position:relative;width:min(440px,100%);max-height:calc(100dvh - 32px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35);padding:40px 30px 26px;isolation:isolate;transform:translateY(22px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .wc-back.on .wc{transform:none}
 .wc::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold);opacity:.35;pointer-events:none}
 .wc-mark{position:absolute;z-index:-1;width:340px;height:340px;top:50%;inset-inline-end:-170px;transform:translateY(-50%) rotate(-12deg);background:var(--gold);opacity:.11;-webkit-mask:url(img/icon-512.png) center/contain no-repeat;mask:url(img/icon-512.png) center/contain no-repeat;pointer-events:none}
