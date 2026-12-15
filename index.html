@@ -445,41 +445,42 @@ footer a{color:var(--ink)}
 </script>
 <!-- Welcome card: shown once to new visitors. Set KASHEED_ENDPOINT below to the Google Apps Script web app URL. -->
 <style>
-.wc-back{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,17,15,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
+.wc-back{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,17,15,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
 .wc-back.on{opacity:1;visibility:visible}
-.wc{position:relative;width:min(440px,100%);max-height:calc(100dvh - 32px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35);padding:40px 30px 26px;isolation:isolate;transform:translateY(22px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.wc{position:relative;width:min(420px,100%);max-height:calc(100dvh - 32px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px rgba(20,17,15,.22),0 2px 8px rgba(20,17,15,.06);padding:38px 28px 28px;isolation:isolate;transform:translateY(18px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .wc-back.on .wc{transform:none}
-.wc::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold);opacity:.35;pointer-events:none}
-.wc-mark{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.wc-mark::before{content:"";position:absolute;width:340px;height:340px;top:50%;inset-inline-end:-170px;transform:translateY(-50%) rotate(-12deg);background:var(--gold);opacity:.11;-webkit-mask:url(img/icon-512.png) center/contain no-repeat;mask:url(img/icon-512.png) center/contain no-repeat}
-.wc-x{position:absolute;top:14px;inset-inline-start:14px;width:34px;height:34px;border:0;background:transparent;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;border-radius:50%}
-.wc-x:hover{color:var(--ink)}
-.wc-logo{height:46px;width:auto;margin:0 auto 18px}
-.wc h2{font-weight:400;font-size:27px;margin:0 0 8px;text-align:center}
-.wc .wc-sub{margin:0 0 22px;color:var(--muted);font-size:15px;text-align:center}
-.wc .wc-eye{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:.22em;font-size:11px;text-transform:uppercase;color:var(--gold);text-align:center;margin:0 0 6px}
-.wc label.f{display:block;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);margin:0 0 6px}
-.wc input[type=text],.wc input[type=tel],.wc select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:12px 12px;outline:none;transition:border-color .2s}
-.wc input:focus,.wc select:focus{border-color:var(--gold)}
-.wc .row{margin:0 0 14px}
+.wc::before{content:"";position:absolute;inset:9px;border:1px solid var(--gold);border-radius:15px;opacity:.22;pointer-events:none}
+.wc-mark{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;border-radius:22px}
+.wc-mark::before{content:"";position:absolute;width:360px;height:360px;top:50%;inset-inline-end:-180px;transform:translateY(-50%) rotate(-12deg);background:var(--gold);opacity:.13;-webkit-mask:url(img/icon-512.png) center/contain no-repeat;mask:url(img/icon-512.png) center/contain no-repeat}
+.wc-x{position:absolute;top:16px;inset-inline-start:16px;width:34px;height:34px;border:0;background:var(--bg);color:var(--muted);font-size:20px;line-height:1;cursor:pointer;border-radius:50%;transition:color .2s,background .2s}
+.wc-x:hover{color:var(--ink);background:var(--line)}
+.wc-logo{height:54px;width:auto;margin:0 auto 20px}
+.wc h2{font-weight:400;font-size:28px;line-height:1.3;margin:0 0 10px;text-align:center}
+.wc .wc-sub{margin:0 auto 26px;max-width:320px;color:var(--ink);opacity:.72;font-size:16px;line-height:1.7;text-align:center}
+.wc label.f{display:block;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;color:var(--ink);margin:0 0 8px}
+.wc input[type=text],.wc input[type=tel],.wc select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+.wc input::placeholder{color:var(--muted);opacity:.7}
+.wc input:focus,.wc select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(131,101,65,.14)}
+.wc .row{margin:0 0 18px}
 .wc .ph{display:flex;gap:8px;direction:ltr}
-.wc .ph select{flex:0 0 auto;width:auto;max-width:46%;padding-inline:8px;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px}
+.wc .ph select{flex:0 0 auto;width:auto;max-width:46%;padding-inline:10px;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px}
 .wc .ph input{flex:1;min-width:0;letter-spacing:.06em;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.wc .err{display:none;color:#b3412e;font-size:13px;margin:6px 0 0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wc .err{display:none;color:#b3412e;font-size:13px;margin:7px 0 0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 .wc .bad .err{display:block}
 .wc .bad input,.wc .bad select{border-color:#b3412e}
-.wc .ok{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:4px 0 18px;cursor:pointer}
-.wc .ok input{margin:3px 0 0;accent-color:var(--gold);width:16px;height:16px;flex:0 0 auto}
-.wc .go{display:block;width:100%;border:0;cursor:pointer;padding:14px 16px;background:var(--ink);color:var(--bg);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;letter-spacing:.06em;transition:opacity .2s}
+.wc .ok{display:flex;gap:10px;align-items:center;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:14px;color:var(--ink);margin:2px 0 20px;cursor:pointer}
+.wc .ok input{margin:0;accent-color:var(--gold);width:18px;height:18px;flex:0 0 auto}
+.wc .go{display:block;width:100%;border:0;cursor:pointer;padding:15px 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;letter-spacing:.04em;transition:opacity .2s,transform .2s}
+.wc .go:hover{transform:translateY(-1px)}
 .wc .go:disabled{opacity:.6;cursor:wait}
-.wc .later{display:block;margin:12px auto 0;background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wc .later{display:block;margin:14px auto 0;background:none;border:0;color:var(--muted);font:inherit;font-size:15px;cursor:pointer}
+.wc .later:hover{color:var(--ink)}
 .wc .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .wc .done{display:none;text-align:center;padding:10px 0 4px}
 .wc.sent form,.wc.sent .wc-intro{display:none}
 .wc.sent .done{display:block}
 .wc .done p{color:var(--muted);margin:0 0 20px}
-.wc .fine{font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0;opacity:.85}
-@media (max-width:420px){.wc{padding:36px 20px 22px}.wc h2{font-size:24px}.wc-mark::before{width:280px;height:280px;inset-inline-end:-140px}}
+@media (max-width:420px){.wc{padding:34px 20px 24px}.wc h2{font-size:25px}.wc-mark::before{width:280px;height:280px;inset-inline-end:-140px}}
 @media (prefers-reduced-motion: reduce){.wc-back,.wc{transition:none}}
 </style>
 <div class="wc-back" id="wc" aria-hidden="true">
@@ -488,7 +489,6 @@ footer a{color:var(--ink)}
 <button class="wc-x" type="button" data-wc-close aria-label="إغلاق · Close">&times;</button>
 <img class="wc-logo logo-l" src="img/kasheed-logo-brown.png" alt="Kasheed كشيد"><img class="wc-logo logo-d" src="img/kasheed-logo-sand.png" alt="Kasheed كشيد">
 <div class="wc-intro">
-<p class="wc-eye"><span class="ar">من الشرقية إلى العالم</span><span class="en">From the Eastern Province to the world</span></p>
 <h2 id="wc-t"><span class="ar">أهلًا بك في كشيد</span><span class="en">Welcome to Kasheed</span></h2>
 <p class="wc-sub"><span class="ar">سجّل اسمك ورقم جوالك، وكن أول من يعرف بموعد الإطلاق والأسعار والمجموعات الجديدة.</span><span class="en">Leave your name and mobile number, and be the first to hear about the launch, prices and new collections.</span></p>
 </div>
@@ -515,12 +515,11 @@ footer a{color:var(--ink)}
 </div>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="row" id="wc-rk" style="margin:0">
-<label class="ok"><input type="checkbox" id="wc-k" required><span><span class="ar">أوافق أن تراسلني كشيد بأخبارها وعروضها، وأقدر ألغي متى ما بغيت.</span><span class="en">I agree to receive Kasheed news and offers, and I can opt out any time.</span></span></label>
-<p class="err" style="margin-top:-12px;margin-bottom:12px"><span class="ar">نحتاج موافقتك عشان نراسلك.</span><span class="en">We need your OK to message you.</span></p>
+<label class="ok"><input type="checkbox" id="wc-k" required><span><span class="ar">أوافق على استقبال أخبار وعروض كشيد</span><span class="en">I agree to receive Kasheed news and offers</span></span></label>
+<p class="err" style="margin-top:-14px;margin-bottom:14px"><span class="ar">نحتاج موافقتك عشان نراسلك.</span><span class="en">We need your OK to message you.</span></p>
 </div>
 <button class="go" type="submit"><span class="ar">سجّلني</span><span class="en">Count me in</span></button>
 <button class="later" type="button" data-wc-close><span class="ar">لاحقًا</span><span class="en">Maybe later</span></button>
-<p class="fine"><span class="ar">نستخدم رقمك لمراسلتك بأخبار كشيد فقط، وما نشاركه مع أحد.</span><span class="en">We only use your number to send Kasheed news, and never share it.</span></p>
 </form>
 <div class="done" aria-live="polite">
 <h2><span class="ar">أهلًا فيك <span id="wc-hi-ar"></span></span><span class="en">Welcome<span id="wc-hi-en"></span></span></h2>
@@ -532,7 +531,7 @@ footer a{color:var(--ink)}
 <script>
 (function(){
   // Google Apps Script web app URL (ends in /exec). Leave empty to keep the card switched off.
-  var KASHEED_ENDPOINT='';
+  var KASHEED_ENDPOINT='https://script.google.com/macros/s/AKfycbyf3OLyitNJ-WfCcW73iJYM4JNibQL8KdFI8_BbCNiHDA1aOd38EQB-sfWMHnCnRAw/exec';
   var K='kasheed-welcome', V='kasheed-vid', back=document.getElementById('wc');
   if(!back) return;
   var card=back.querySelector('.wc'), f=document.getElementById('wc-f');
