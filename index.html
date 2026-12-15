@@ -450,7 +450,8 @@ footer a{color:var(--ink)}
 .wc{position:relative;width:min(440px,100%);max-height:calc(100dvh - 32px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35);padding:40px 30px 26px;isolation:isolate;transform:translateY(22px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .wc-back.on .wc{transform:none}
 .wc::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold);opacity:.35;pointer-events:none}
-.wc-mark{position:absolute;z-index:-1;width:340px;height:340px;top:50%;inset-inline-end:-170px;transform:translateY(-50%) rotate(-12deg);background:var(--gold);opacity:.11;-webkit-mask:url(img/icon-512.png) center/contain no-repeat;mask:url(img/icon-512.png) center/contain no-repeat;pointer-events:none}
+.wc-mark{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.wc-mark::before{content:"";position:absolute;width:340px;height:340px;top:50%;inset-inline-end:-170px;transform:translateY(-50%) rotate(-12deg);background:var(--gold);opacity:.11;-webkit-mask:url(img/icon-512.png) center/contain no-repeat;mask:url(img/icon-512.png) center/contain no-repeat}
 .wc-x{position:absolute;top:14px;inset-inline-start:14px;width:34px;height:34px;border:0;background:transparent;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;border-radius:50%}
 .wc-x:hover{color:var(--ink)}
 .wc-logo{height:46px;width:auto;margin:0 auto 18px}
@@ -478,7 +479,7 @@ footer a{color:var(--ink)}
 .wc.sent .done{display:block}
 .wc .done p{color:var(--muted);margin:0 0 20px}
 .wc .fine{font-size:12px;color:var(--muted);text-align:center;margin:14px 0 0;opacity:.85}
-@media (max-width:420px){.wc{padding:36px 20px 22px}.wc h2{font-size:24px}.wc-mark{width:280px;height:280px;inset-inline-end:-140px}}
+@media (max-width:420px){.wc{padding:36px 20px 22px}.wc h2{font-size:24px}.wc-mark::before{width:280px;height:280px;inset-inline-end:-140px}}
 @media (prefers-reduced-motion: reduce){.wc-back,.wc{transition:none}}
 </style>
 <div class="wc-back" id="wc" aria-hidden="true">
