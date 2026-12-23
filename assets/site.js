@@ -24,7 +24,7 @@
 
   /* pages: home, kanaf, collection, story, order (#name in the address) */
   var views={}; document.querySelectorAll('.view').forEach(function(v){views[v.getAttribute('data-view')]=v});
-  var current=null, alias={top:'home',sizes:'order'};
+  var current=null, alias={top:'home',sizes:'kanaf',order:'kanaf',collection:'collections'};
   function nameFromHash(){var h=location.hash.replace('#','');h=alias[h]||h;return views[h]?h:'home'}
   function mark(name){document.querySelectorAll('[data-go]').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-go')===name)})}
   function show(name,sub){
@@ -41,7 +41,7 @@
     if(prev&&!still){prev.classList.add('out');setTimeout(go,380)}else go();
   }
   function scrollToSub(id){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:still?'auto':'smooth'})}
-  var titles={home:document.title,kanaf:'كَنَف · Kanaf | كشيد Kasheed',collection:'مجموعة شِيَم · Shiyam | كشيد Kasheed',story:'قصتنا · Our story | كشيد Kasheed',order:'الطلب · Ordering | كشيد Kasheed'};
+  var titles={home:document.title,kanaf:'كَنَف · Kanaf | كشيد Kasheed',collections:'الكولكشنات · Collections | كشيد Kasheed',story:'قصتنا · Our story | كشيد Kasheed',faq:'الأسئلة · FAQ | كشيد Kasheed',contact:'موقعنا · Find us | كشيد Kasheed'};
   document.addEventListener('click',function(e){
     var a=e.target.closest('[data-go]'); if(!a) return;
     e.preventDefault(); var name=a.getAttribute('data-go'), sub=a.getAttribute('data-sub');
@@ -49,22 +49,20 @@
     if(location.hash!==h){try{history.pushState(null,'',h)}catch(err){location.hash=h}}
     show(name,sub);
   });
-  window.addEventListener('popstate',function(){show(nameFromHash())});
-  window.addEventListener('hashchange',function(){show(nameFromHash())});
+  function fromHash(){var h=location.hash.replace('#','');show(nameFromHash(),h==='sizes'?'sizes':null)}
+  window.addEventListener('popstate',fromHash);
+  window.addEventListener('hashchange',fromHash);
   var startHash=location.hash.replace('#','');
   show(nameFromHash(), startHash==='sizes'?'sizes':null);
 
   /* header: solid after scrolling, hides while scrolling down */
-  var hdr=document.getElementById('hdr'), sticky=document.getElementById('sticky'), lastY=0, band=null;
+  var hdr=document.getElementById('hdr'), sticky=document.getElementById('sticky'), lastY=0;
   function onScroll(){
     var yy=window.scrollY||0;
     hdr.classList.toggle('solid',yy>40);
     hdr.classList.toggle('hide',yy>lastY&&yy>420&&!document.body.classList.contains('menu-on'));
     lastY=yy;
     if(sticky) sticky.classList.toggle('on',(current==='home'&&yy>window.innerHeight*.85)||(current==='kanaf'&&yy>window.innerHeight*1.1));
-    if(!still){band=band||document.querySelector('.band picture img');
-      if(band&&current==='home'&&window.innerWidth>760){var r=band.parentNode.parentNode.getBoundingClientRect();var p=(r.top+r.height/2-window.innerHeight/2)/window.innerHeight;
-        band.style.transform=(en.checked?'scaleX(-1) ':'')+'translateY('+(p*-40).toFixed(1)+'px)'}}
   }
   window.addEventListener('scroll',onScroll,{passive:true});
 
