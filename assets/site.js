@@ -48,15 +48,18 @@
   var hero=document.querySelector('.khero'), bgs=[].slice.call(document.querySelectorAll('.kbg')), chips=[].slice.call(document.querySelectorAll('.kchips button')), ci=1, auto=true;
   function heroPos(){
     if(!chips.length) return;
-    var f=parseFloat(chips[ci].getAttribute('data-f'));
-    bgs.forEach(function(img){
-      if(!small.matches){img.style.objectPosition='';return}
-      var nw=img.naturalWidth||2600, nh=img.naturalHeight||1228, cw=img.clientWidth||window.innerWidth, ch=img.clientHeight||window.innerHeight;
-      var sw=nw*(ch/nh); if(sw<=cw){img.style.objectPosition='50% 0';return}
-      var p=(f*sw-cw/2)/(sw-cw); p=Math.max(0,Math.min(1,p));
-      img.style.objectPosition=(p*100).toFixed(2)+'% 0';
-    });
-    if(hero) hero.style.setProperty('--sx',(f*100).toFixed(1)+'%');
+    var mob=small.matches, f=parseFloat(chips[ci].getAttribute(mob?'data-f':'data-fd'));
+    var img=bgs.filter(function(i){return i.offsetParent!==null})[0]||bgs[0];
+    var nw=img.naturalWidth||2600, nh=img.naturalHeight||(mob?1228:1386), cw=img.clientWidth||window.innerWidth, ch=img.clientHeight||window.innerHeight;
+    var scale=Math.max(cw/nw,ch/nh), sw=nw*scale;
+    if(mob){
+      var p=sw>cw?(f*sw-cw/2)/(sw-cw):.5; p=Math.max(0,Math.min(1,p));
+      bgs.forEach(function(i){i.style.objectPosition=(p*100).toFixed(2)+'% 0'});
+    }else{
+      bgs.forEach(function(i){i.style.objectPosition=''});
+      var x=(cw-sw)/2+f*sw;
+      if(hero) hero.style.setProperty('--sx',(x/cw*100).toFixed(1)+'%');
+    }
   }
   function pickHero(i,user){ci=(i+3)%3;chips.forEach(function(b,j){b.classList.toggle('on',j===ci)});if(user&&hero)hero.classList.add('spot');heroPos()}
   chips.forEach(function(b,i){b.addEventListener('click',function(){auto=false;pickHero(i,true)})});
