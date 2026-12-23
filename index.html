@@ -72,7 +72,10 @@ header nav{animation:drop .8s ease both}
 header{position:relative}
 header nav{position:absolute;top:0;inset-inline:0;z-index:5;border-bottom:0!important}
 .khero{position:relative;min-height:100svh;overflow:hidden}
-.kbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:var(--dim);transition:object-position 1.1s cubic-bezier(.6,0,.2,1)}
+.kbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:object-position 1.1s cubic-bezier(.6,0,.2,1)}
+.kbg-n{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kbg-d{display:none}:root:not([data-theme="light"]) .kbg-n{display:block}}
+:root[data-theme="dark"] .kbg-d{display:none}:root[data-theme="dark"] .kbg-n{display:block}
 .kfade{position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(to bottom,transparent,var(--bg) 92%)}
 .khead{position:absolute;z-index:2;top:clamp(84px,11vh,124px);inset-inline:0;text-align:center;padding:0 16px}
 .khead .ey{margin:0;font-size:13px;letter-spacing:.12em;color:var(--gold)}
@@ -105,7 +108,7 @@ header nav{position:absolute;top:0;inset-inline:0;z-index:5;border-bottom:0!impo
 </div>
 </div></nav>
 <div class="khero">
-<img class="kbg" id="kbg" fetchpriority="high" src="img/hero-kanaf-trio.jpg" alt="كَنَف بألوانه الثلاثة: وبر وبُن وصدف · Kanaf in Wabar, Bunn and Sadaf">
+<img class="kbg kbg-d" fetchpriority="high" src="img/hero-kanaf-trio.jpg" alt="كَنَف بألوانه الثلاثة: وبر وبُن وصدف · Kanaf in Wabar, Bunn and Sadaf"><img class="kbg kbg-n" loading="lazy" src="img/hero-kanaf-trio-night.jpg" alt="" aria-hidden="true">
 <div class="kfade"></div>
 <div class="khead">
 <p class="ey sans"><span class="ar">مجموعة شِيَم · القطعة الأولى</span><span class="en">The Shiyam Collection · The first piece</span></p>
@@ -479,9 +482,9 @@ footer a{color:var(--ink)}
 </script>
 <script>
 (function(){
-  var bg=document.getElementById('kbg'), chips=[].slice.call(document.querySelectorAll('.kchips button')), ci=1, auto=true;
-  if(!bg||!chips.length) return;
-  function pick(i){ci=i;chips.forEach(function(b,j){b.classList.toggle('on',j===i)});bg.style.objectPosition=chips[i].getAttribute('data-p')+'% 50%'}
+  var bgs=[].slice.call(document.querySelectorAll('.kbg')), chips=[].slice.call(document.querySelectorAll('.kchips button')), ci=1, auto=true;
+  if(!bgs.length||!chips.length) return;
+  function pick(i){ci=i;chips.forEach(function(b,j){b.classList.toggle('on',j===i)});bgs.forEach(function(b){b.style.objectPosition=chips[i].getAttribute('data-p')+'% 50%'})}
   chips.forEach(function(b,i){b.addEventListener('click',function(){auto=false;pick(i)})});
   var small=window.matchMedia('(max-width:760px)'), still=window.matchMedia('(prefers-reduced-motion: reduce)');
   setInterval(function(){if(auto&&small.matches&&!still.matches&&!document.hidden)pick((ci+1)%3)},3400);
