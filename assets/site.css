@@ -100,7 +100,7 @@ body.menu-on .mfoot{opacity:1}
 @keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
 .kfade{position:absolute;inset:auto 0 0 0;height:42%;background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--bg) 70%,transparent) 55%,var(--bg) 94%)}
 .khead{position:absolute;z-index:2;top:clamp(78px,10vh,108px);inset-inline:0;text-align:center;padding:0 16px}
-.khead h1{line-height:1.3;margin:4px 0 0;font-size:clamp(60px,min(7vw,11.5vh),112px)}
+.khead h1{line-height:1.3;margin:18px 0 0;font-size:clamp(60px,min(7vw,11.5vh),112px)}
 .khead .rule,.orn{display:block;width:0;height:1px;background:var(--gold);margin:16px auto 0;animation:rule 1.4s var(--ease) 1.5s forwards}
 @keyframes rule{to{width:90px}}
 .kfoot{position:absolute;z-index:2;bottom:clamp(40px,8vh,80px);inset-inline:0;text-align:center;padding:0 16px}
@@ -132,7 +132,7 @@ body.menu-on .mfoot{opacity:1}
  .khead,.kfoot{position:relative;top:auto;bottom:auto}
  .khead{padding:0 16px}
  .khead .ey{font-size:11.5px}
- .khead h1{font-size:66px;line-height:1.3;margin:2px 0 0}
+ .khead h1{font-size:66px;line-height:1.3;margin:12px 0 0}
  .klat{font-size:12px;margin:-4px 0 0}
  .kfoot{padding-top:14px}
  .kchips{margin-bottom:10px}
