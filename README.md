@@ -8,7 +8,9 @@ Static site (plain HTML/CSS, a few lines of JS). No build step.
 ## Structure
 
 ```
-index.html            Main page (Arabic/English, light/dark, WhatsApp ordering)
+index.html            The whole site: pages Home, Kanaf, Collection, Story, Ordering (#kanaf, #collection, #story, #order)
+assets/site.css       Colours, type, layout and animation
+assets/site.js        Language, page menu, scroll reveals, Kanaf colour/size picker
 404.html              Not-found page
 img/                  Product, lookbook, box and logo images; og-image.jpg for link previews
 favicon.ico, favicon-32.png, apple-touch-icon.png, site.webmanifest
@@ -42,5 +44,6 @@ The site also works as-is on Netlify, Cloudflare Pages or Vercel (publish direct
 ## Editing
 
 - **WhatsApp number**: search `966511858997` in `index.html`.
-- **Prices**: replace `السعر يُعلن مع الإطلاق` / `Price announced at launch` in each product card.
+- **Kanaf price**: add it on the Kanaf page next to the colour picker (search `السعر يُعلن قريبًا`).
+- **Samt and Shahm**: shown as "coming soon" with pre-blurred images `img/soon-*.jpg`; swap in the real images when they launch.
 - **Language**: visitor choice is remembered; `?lang=en` / `?lang=ar` forces one.

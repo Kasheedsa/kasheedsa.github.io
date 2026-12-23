@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,8 +13,6 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" as="image" href="img/hero-kanaf-trio.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://kasheedsa.github.io/">
 <meta property="og:url" content="https://kasheedsa.github.io/">
 <meta property="og:type" content="website">
@@ -30,466 +28,230 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ClothingStore","name":"Kasheed كشيد","description":"Handcrafted waistcoats from the Eastern Province, Saudi Arabia.","url":"https://kasheedsa.github.io/","logo":"https://kasheedsa.github.io/img/kasheed-logo-brown.png","image":"https://kasheedsa.github.io/img/og-kanaf.jpg","telephone":"+966511858997","address":{"@type":"PostalAddress","addressRegion":"Eastern Province","addressCountry":"SA"},"sameAs":["https://www.instagram.com/kasheed.sa/","https://www.tiktok.com/@kasheed.sa"]}
 </script>
-<style>
-:root{--bg:#f6f1e9;--ink:#1d1a17;--muted:#6b625a;--line:#ddd3c4;--card:#fffaf2;--gold:#836541;--dim:none}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#14110f;--ink:#f1e9dc;--muted:#a99f92;--line:#3a332c;--card:#1d1916;--gold:#d5c197;--dim:brightness(.6) saturate(.9)}}
-:root[data-theme="dark"]{--bg:#14110f;--ink:#f1e9dc;--muted:#a99f92;--line:#3a332c;--card:#1d1916;--gold:#d5c197;--dim:brightness(.6) saturate(.9)}
-.logo-d{display:none!important}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo-l{display:none!important}:root:not([data-theme="light"]) .logo-d{display:block!important}}
-:root[data-theme="dark"] .logo-l{display:none!important}
-:root[data-theme="dark"] .logo-d{display:block!important}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6;direction:rtl}
-body:has(#l-en:checked){direction:ltr}
-body:has(#l-ar:checked) .en{display:none!important}
-body:has(#l-en:checked) .ar{display:none!important}
-.ar{font-family:"Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif}
-img{display:block;max-width:100%}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-.sans{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.lang{position:absolute;opacity:0;pointer-events:none}
-.tog label{cursor:pointer;padding:6px 12px;border:1px solid var(--line);font-size:13px}
-body:has(#l-ar:checked) .tog label[for=l-ar],body:has(#l-en:checked) .tog label[for=l-en]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.btn{display:inline-block;padding:13px 24px;text-decoration:none;font-size:14px;letter-spacing:.04em;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.btn.dark{background:var(--ink);color:var(--bg)}
-.btn.line{border:1px solid var(--ink);color:var(--ink)}
-.btn,.ord{transition:transform .25s ease,box-shadow .25s ease,opacity .25s ease}
-.btn:hover,.ord:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.15)}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
-@keyframes settle{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:scale(1)}}
-@keyframes pulse{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
-@media (prefers-reduced-motion: no-preference){
-header nav{animation:drop .8s ease both}
-.khead>*,.kfoot>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-.khead>*:nth-child(2){animation-delay:.15s}.khead>*:nth-child(3){animation-delay:.3s}.kfoot>*:nth-child(1){animation-delay:.45s}.kfoot>*:nth-child(2){animation-delay:.58s}.kfoot>*:nth-child(3){animation-delay:.7s}
-.kbg{animation:settle 1.8s cubic-bezier(.2,.7,.2,1) both}
-.hint{animation:pulse 2.2s ease-in-out infinite}
-}
-
-/* Kanaf hero: full-bleed photo, text on top, bottom melts into the page */
-header{position:relative}
-header nav{position:absolute;top:0;inset-inline:0;z-index:5;border-bottom:0!important}
-.khero{position:relative;min-height:100svh;overflow:hidden}
-.kbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:object-position 1.1s cubic-bezier(.6,0,.2,1)}
-.kbg-n{display:none}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kbg-d{display:none}:root:not([data-theme="light"]) .kbg-n{display:block}}
-:root[data-theme="dark"] .kbg-d{display:none}:root[data-theme="dark"] .kbg-n{display:block}
-.kfade{position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(to bottom,transparent,var(--bg) 92%)}
-.khead{position:absolute;z-index:2;top:clamp(84px,11vh,124px);inset-inline:0;text-align:center;padding:0 16px}
-.khead .ey{margin:0;font-size:13px;letter-spacing:.12em;color:var(--gold)}
-.khead h1{font-family:Amiri,"Geeza Pro",serif;font-weight:400;line-height:1;margin:8px 0 2px;font-size:clamp(70px,8vw,120px)}
-.khead h1 .en{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.06em}
-.klat{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.35em;font-size:15px;color:var(--gold);margin:0}
-.kfoot{position:absolute;z-index:2;bottom:clamp(36px,7vh,70px);inset-inline:0;text-align:center;padding:0 16px}
-.kchips{display:inline-flex;gap:6px;margin:0 0 20px;flex-wrap:wrap;justify-content:center}
-.kchips button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 70%,transparent);color:var(--ink);padding:9px 16px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;min-height:42px}
-.kchips button.on{border-color:var(--ink)}
-.kchips i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
-.kfoot .ksub{font-size:17px;color:var(--muted);margin:0 0 20px}
-.kfoot .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-@media (min-width:761px){.kbg{object-position:50% 50%!important}}
-@media (max-width:760px){.khead{top:92px}.khead h1{font-size:76px}.kfade{height:46%}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<a class="skip" href="#collection">تخطَّ إلى المجموعة · Skip to collection</a>
-<header>
 <input class="lang" type="radio" name="lang" id="l-ar" checked>
 <input class="lang" type="radio" name="lang" id="l-en">
-<nav class="sans" style="border-bottom:1px solid var(--line)"><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;gap:12px;flex-wrap:wrap">
-<span><img class="logo-l" src="img/kasheed-logo-brown.png" alt="Kasheed كشيد" style="height:40px;width:auto"><img class="logo-d" src="img/kasheed-logo-sand.png" alt="Kasheed كشيد" style="height:40px;width:auto"></span>
-<div style="display:flex;gap:16px;font-size:14px;flex-wrap:wrap;align-items:center">
-<a href="#collection" style="color:var(--ink);text-decoration:none"><span class="ar">المجموعة</span><span class="en">Collection</span></a>
-<a href="#sizes" style="color:var(--ink);text-decoration:none"><span class="ar">المقاسات</span><span class="en">Sizes</span></a>
-<a href="#order" style="color:var(--ink);text-decoration:none"><span class="ar">الطلب</span><span class="en">Order</span></a>
-<span class="tog" style="display:flex;gap:0"><label for="l-ar">عربي</label><label for="l-en">English</label></span>
+<a class="skip" href="#main"><span class="ar">تخطَّ إلى المحتوى</span><span class="en">Skip to content</span></a>
+<div class="intro" aria-hidden="true"><img src="img/kasheed-logo-sand.png" alt=""><i></i></div>
+<header class="top" id="hdr">
+<div class="bar">
+<a class="brand" href="#top" data-go="home" aria-label="Kasheed"><img class="logo-l" src="img/kasheed-logo-brown.png" alt="Kasheed كشيد"><img class="logo-d" src="img/kasheed-logo-sand.png" alt="Kasheed كشيد"></a>
+<nav class="links" aria-label="Main"><a href="#top" data-go="home"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="#kanaf" data-go="kanaf"><span class="ar">كَنَف</span><span class="en">Kanaf</span></a><a href="#collection" data-go="collection"><span class="ar">المجموعة</span><span class="en">Collection</span></a><a href="#story" data-go="story"><span class="ar">قصتنا</span><span class="en">Our story</span></a><a href="#order" data-go="order"><span class="ar">الطلب</span><span class="en">Ordering</span></a></nav>
+<div class="act">
+<span class="tog"><label for="l-ar">ع</label><label for="l-en">EN</label></span>
+<a class="mini" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب مسبقًا</span><span class="en">Pre-order</span></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </div>
-</div></nav>
+</div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+<div class="mlinks"><a href="#top" data-go="home" style="--i:0"><span class="n">01</span><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="#kanaf" data-go="kanaf" style="--i:1"><span class="n">02</span><span class="ar">كَنَف</span><span class="en">Kanaf</span></a><a href="#collection" data-go="collection" style="--i:2"><span class="n">03</span><span class="ar">المجموعة</span><span class="en">Collection</span></a><a href="#story" data-go="story" style="--i:3"><span class="n">04</span><span class="ar">قصتنا</span><span class="en">Our story</span></a><a href="#order" data-go="order" style="--i:4"><span class="n">05</span><span class="ar">الطلب</span><span class="en">Ordering</span></a></div>
+<div class="mfoot"><span class="tog"><label for="l-ar">عربي</label><label for="l-en">English</label></span><a href="https://www.instagram.com/kasheed.sa/">Instagram</a><a href="https://www.tiktok.com/@kasheed.sa">TikTok</a></div>
+</div>
+<main id="main">
+<section class="view" data-view="home">
 <div class="khero">
 <img class="kbg kbg-d" fetchpriority="high" src="img/hero-kanaf-trio.jpg" alt="كَنَف بألوانه الثلاثة: وبر وبُن وصدف · Kanaf in Wabar, Bunn and Sadaf"><img class="kbg kbg-n" loading="lazy" src="img/hero-kanaf-trio-night.jpg" alt="" aria-hidden="true">
 <div class="kfade"></div>
 <div class="khead">
-<p class="ey sans"><span class="ar">مجموعة شِيَم · القطعة الأولى</span><span class="en">The Shiyam Collection · The first piece</span></p>
+<p class="ey"><span class="ar">مجموعة شِيَم · القطعة الأولى</span><span class="en">The Shiyam Collection · The first piece</span></p>
 <h1><span class="ar">كَنَف</span><span class="en">Kanaf</span></h1>
 <p class="klat ar">KANAF</p>
+<i class="rule"></i>
 </div>
-<div class="kfoot sans">
+<div class="kfoot">
 <div class="kchips"><button type="button" data-p="26"><i style="background:#b8926a"></i><span class="ar">وبر</span><span class="en">Wabar</span></button><button type="button" data-p="50" class="on"><i style="background:#4a3226"></i><span class="ar">بُن</span><span class="en">Bunn</span></button><button type="button" data-p="74"><i style="background:#ece6da"></i><span class="ar">صدف</span><span class="en">Sadaf</span></button></div>
 <p class="ksub"><span class="ar">صخمة الشتاء بياقة فرو، تليق على الثوب والقميص.</span><span class="en">The winter waistcoat with a shearling collar, made for the thobe and the shirt.</span></p>
-<div class="btns"><a class="btn dark" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب مسبقًا</span><span class="en">Pre-order</span></a><a class="btn line" href="#collection"><span class="ar">اكتشف كَنَف</span><span class="en">Discover Kanaf</span></a></div>
+<div class="btns"><a class="btn dark" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب مسبقًا</span><span class="en">Pre-order</span></a><a class="btn line" href="#kanaf" data-go="kanaf"><span class="ar">اكتشف كَنَف</span><span class="en">Discover Kanaf</span></a></div>
 </div>
+<div class="scroll-cue" aria-hidden="true"><i></i></div>
 </div>
-</header>
-<main>
 
-<style>
-.sec{padding:60px 0;border-top:1px solid var(--line)}
-.eyebrow{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:.2em;font-size:12px;text-transform:uppercase;color:var(--gold);margin:0}
-.h2{font-size:32px;font-weight:400;margin:8px 0 28px}
-.story{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
-.story p.txt{color:var(--muted);font-size:17px;margin:0 0 14px}
-</style>
-<section class="sec">
-<div class="wrap story">
-<img loading="lazy" decoding="async" src="img/look-prague.jpg" alt="Kanaf in Bunn on the Charles Bridge, Prague" style="width:100%;aspect-ratio:4/5;object-fit:cover">
+<section class="quote">
+<p class="ey" data-r><span class="ar">الاسم</span><span class="en">The name</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">كَنَف: الدِّفا والحِمى</span><span class="en">Kanaf: warmth and shelter</span></h2>
+<p data-r style="--d:.2s"><span class="ar">أول شيمة من مجموعة شِيَم. قطعة تحضنك في ليالي الشتاء، وتليق عليك في المجلس والسفر.</span><span class="en">The first trait of the Shiyam Collection. A piece that keeps you warm on winter nights, and looks right in the majlis and on the road.</span></p>
+<i class="orn" data-r style="--d:.3s"></i>
+</section>
+
+<section class="band">
+<picture><source media="(max-width:760px)" srcset="img/look-saihat.jpg"><img loading="lazy" src="img/band-saihat.jpg" alt="Kanaf in Wabar on the Saihat corniche" data-par></picture>
+<div class="sh"></div><div class="ft"></div><div class="fb"></div>
+<div class="tx">
+<p class="ey" data-r><span class="ar">من الشرقية إلى العالم</span><span class="en">From the Eastern Province to the world</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">دفا الشتاء، على طريقتنا</span><span class="en">Winter warmth, our way</span></h2>
+<p data-r style="--d:.2s"><span class="ar">تنلبس فوق الثوب في ليالي البر والكشتات، وفوق التريكو في سفرات الشتاء.</span><span class="en">Over a thobe on desert nights and camping trips, over knitwear when you travel in winter.</span></p>
+<a class="lnk" href="#story" data-go="story" data-r style="--d:.3s"><span class="ar">قصتنا</span><span class="en">Our story</span></a>
+</div>
+</section>
+
+<section class="split wrapw">
+<div class="img" data-r="img"><img loading="lazy" src="img/k03-shearling.jpg" alt="Kanaf shearling collar up close"></div>
+<div class="tx">
+<p class="ey" data-r>K-03</p>
+<h2 data-r style="--d:.1s"><span class="ar">التفاصيل اللي تنحس</span><span class="en">Details you can feel</span></h2>
+<p data-r style="--d:.2s"><span class="ar">ياقة فرو شيرلينغ ناعمة، صوف دافي، وحواف جلد على الجيوب. كل قطعة تتفصّل من رسومات خياط كاملة وتنراجع مقاس بمقاس.</span><span class="en">A soft shearling collar, warm wool and leather-trimmed pockets. Every piece is cut from full tailor drawings and checked size by size.</span></p>
+<a class="btn dark" href="#kanaf" data-go="kanaf" data-r style="--d:.3s"><span class="ar">اختر لونك ومقاسك</span><span class="en">Choose your colour and size</span></a>
+</div>
+</section>
+
+<section class="soonband">
+<div class="hd"><p class="ey" data-r><span class="ar">مجموعة شِيَم</span><span class="en">The Shiyam Collection</span></p><h2 data-r style="--d:.1s"><span class="ar">والباقي… قريبًا</span><span class="en">And the rest, soon</span></h2></div>
+<div class="duo">
+<a href="#collection" data-go="collection" data-r="img"><img loading="lazy" src="img/soon-k01-charcoal.jpg" alt="Samt, coming soon"><span class="lb"><span class="k">K-01</span><span class="n"><span class="ar">سَمْت</span><span class="en">Samt</span></span><span class="q">COMING SOON</span></span></a>
+<a href="#collection" data-go="collection" data-r="img" style="--d:.15s"><img loading="lazy" src="img/soon-k02-burgundy.jpg" alt="Shahm, coming soon"><span class="lb"><span class="k">K-02</span><span class="n"><span class="ar">شَهْم</span><span class="en">Shahm</span></span><span class="q">COMING SOON</span></span></a>
+</div>
+<p class="ig" data-r><span class="ar">تابعنا على <a href="https://www.instagram.com/kasheed.sa/">@kasheed.sa</a> وتعرف أول.</span><span class="en">Follow <a href="https://www.instagram.com/kasheed.sa/">@kasheed.sa</a> to hear first.</span></p>
+</section>
+
+<section class="giftb">
+<div class="img" data-r="img"><img loading="lazy" src="img/box-sand.jpg" alt="The sand box"></div>
+<div class="tx">
+<p class="ey" data-r><span class="ar">البوكس</span><span class="en">The box</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">جاهزة كهدية، وتستاهل تنحفظ</span><span class="en">Ready to give, worth keeping</span></h2>
+<p data-r style="--d:.2s"><span class="ar">كَنَف توصلك في البوكس الرملي: صلب بغطاء مغناطيسي، مع كيس تسوّق بنفس اللون وكرت شكر.</span><span class="en">Kanaf arrives in the sand box: rigid, magnetic lid, with a matching shopping bag and a thank-you card.</span></p>
+</div>
+</section>
+</section>
+<section class="view" data-view="kanaf" hidden>
+<div class="phead"><p class="ey" data-r><span class="ar">مجموعة شِيَم · K-03</span><span class="en">The Shiyam Collection · K-03</span></p><h1 data-r style="--d:.1s"><span class="ar">كَنَف</span><span class="en">Kanaf</span></h1><p class="klat ar" data-r style="--d:.2s">KANAF</p></div>
+<section class="pick">
+<div class="ph" data-r="img"><img loading="lazy" src="img/k03-camel.jpg" alt="Kanaf in Wabar" data-c="wabar"><img class="on" src="img/k03-chocolate.jpg" alt="Kanaf in Bunn" data-c="bunn"><img loading="lazy" src="img/k03-ivory.jpg" alt="Kanaf in Sadaf" data-c="sadaf"></div>
 <div>
-<p class="eyebrow"><span class="ar">من نحن</span><span class="en">Who we are</span></p>
-<h2 class="h2"><span class="ar">كشيد</span><span class="en">Kasheed</span></h2>
-<p class="txt ar">علامة سعودية راقية تستلهم جمال تراثنا وثراء ألوان بيئتنا، لنقدّم قطعًا تحمل بصمة عصرية بروح أصيلة.</p>
-<p class="txt ar">نؤمن أن الأناقة تفاصيل، لذلك نصمّم كل قطعة لتكون لمسة مميزة تكمّل حضورك وتعبّر عنك بثقة وذوق.</p>
-<p class="txt ar">من الشرقية إلى العالم.</p>
-<p class="txt en">A refined Saudi brand inspired by the beauty of our heritage and the rich colors of our environment. We create pieces that blend timeless authenticity with a modern spirit.</p>
-<p class="txt en">We believe elegance is in the details, so we design each piece to be a distinctive touch that completes your presence and expresses confidence and taste.</p>
-<p class="txt en">From the Eastern Province to the world.</p>
-</div>
-</div>
-</section>
-
-<section class="sec">
-<div class="wrap story">
-<img loading="lazy" decoding="async" src="img/k03-shearling.jpg" alt="Kanaf shearling collar up close" style="width:100%;aspect-ratio:4/5;object-fit:cover">
-<div>
-<p class="eyebrow"><span class="ar">قصتنا</span><span class="en">Our story</span></p>
-<h2 class="h2"><span class="ar">إرث بتفصيل حاد</span><span class="en">Heritage, cut sharp</span></h2>
-<p class="txt ar">كشيد بدأ من فكرة بسيطة: الصخمة هي القطعة اللي ترفع الثوب والقميص بنفس الوقت. أخذنا الشكل الكلاسيكي وأضفنا له تفاصيل تشبهنا، من نقشة مأخوذة من شعارنا إلى ألوان من نخيل القطيف وساحل الخليج وجلسات المجلس.</p>
-<p class="txt ar">كل قطعة تتفصّل من رسومات خياط كاملة، تنراجع مقاس بمقاس، وتنتهي بتفاصيل ما تنتبه لها إلا من قريب. من الشرقية، وللعالم.</p>
-<p class="txt en">Kasheed started from a simple idea: the waistcoat is the one piece that dresses up a thobe and a shirt alike. We took that classic shape and gave it details that belong here, from a pattern drawn from our own mark to colours taken from the palm farms of Qatif, the Gulf coast and evening majlis.</p>
-<p class="txt en">Every piece is cut from full tailor drawings, checked size by size, and finished with details you only notice up close. From the Eastern Province, to the world.</p>
-</div>
+<p class="d"><span class="ar">صوف ناعم وياقة فرو شيرلينغ تحضن الرقبة. تفصيل يجلس صح فوق الثوب والقميص، بثلاثة ألوان من الشتاء.</span><span class="en">Soft wool and a shearling collar that wraps the neck. Cut to sit right over a thobe or a shirt, in three winter colours.</span></p>
+<h4><span class="ar">اللون</span><span class="en">Colour</span> · <span id="cname">بُن</span></h4>
+<div class="sws"><button data-c="wabar" data-ar="وبر" data-en="Wabar"><i style="background:#b8926a"></i><span class="ar">وبر</span><span class="en">Wabar</span></button><button data-c="bunn" data-ar="بُن" data-en="Bunn" class="on"><i style="background:#4a3226"></i><span class="ar">بُن</span><span class="en">Bunn</span></button><button data-c="sadaf" data-ar="صدف" data-en="Sadaf"><i style="background:#ece6da"></i><span class="ar">صدف</span><span class="en">Sadaf</span></button></div>
+<h4><span class="ar">المقاس</span><span class="en">Size</span> <a class="sg" href="#order" data-go="order" data-sub="sizes"><span class="ar">دليل المقاسات</span><span class="en">Size guide</span></a></h4>
+<div class="szs"><button>S</button><button class="on">M</button><button>L</button></div>
+<a class="go" id="go" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب كَنَف مسبقًا</span><span class="en">Pre-order Kanaf</span></a>
+<p class="sm"><span class="ar">يفتح الواتساب برسالة فيها اللون والمقاس اللي اخترتهم. السعر يُعلن قريبًا.</span><span class="en">Opens WhatsApp with your colour and size filled in. Price announced soon.</span></p>
+<ul class="spec">
+<li><span class="ar">الياقة</span><span class="en">Collar</span><b><span class="ar">فرو شيرلينغ</span><span class="en">Shearling</span></b></li>
+<li><span class="ar">يليق على</span><span class="en">Wear it over</span><b><span class="ar">الثوب والتريكو</span><span class="en">Thobe or knitwear</span></b></li>
+<li><span class="ar">المقاسات</span><span class="en">Sizes</span><b>S · M · L</b></li>
+<li><span class="ar">التغليف</span><span class="en">Packaging</span><b><span class="ar">البوكس الرملي</span><span class="en">Sand box</span></b></li>
+</ul>
 </div>
 </section>
-
-<style>
-.grid3{display:grid;gap:20px;grid-template-columns:1fr}
-@media (min-width:780px){.grid3{grid-template-columns:repeat(3,1fr)}}
-.piece{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
-.piece .ph{width:100%;aspect-ratio:4/5;object-fit:cover}
-.piece .body{padding:22px;display:flex;flex-direction:column;flex:1}
-.code{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--muted)}
-.piece h3{font-size:25px;font-weight:400;margin:4px 0 10px}
-.piece p.d{margin:0 0 12px;color:var(--muted);font-size:15px}
-.piece ul{margin:0 0 16px;padding-inline-start:18px;color:var(--muted);font-size:14px}
-.price{font-size:14px;margin:0 0 12px;color:var(--gold)}
-.ord{display:block;text-align:center;margin:0 0 16px;padding:11px 16px;background:var(--ink);color:var(--bg);text-decoration:none;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:14px}
-.detail{display:flex;gap:10px;align-items:center;margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
-.detail img{width:64px;height:64px;object-fit:cover}
-.detail span{font-size:13px;color:var(--muted)}
-</style>
-<style>
-.feat{display:grid;gap:0;background:var(--card);border:1px solid var(--line);grid-template-columns:1fr;margin:0 0 20px;overflow:hidden}
-@media (min-width:780px){.feat{grid-template-columns:1fr 1fr}}
-.feat .ph{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
-.feat .body{padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;justify-content:center}
-.feat h3{font-family:Amiri,"Geeza Pro",serif;font-size:56px;font-weight:400;margin:4px 0 6px;line-height:1.1}
-.feat h3 .en{font-family:"Cormorant Garamond",Georgia,serif}
-.feat .ord{max-width:320px}
-.sw3{display:flex;gap:14px;margin:0 0 18px;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);flex-wrap:wrap}
-.sw3 span{display:flex;align-items:center;gap:7px}.sw3 i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
-.grid2{display:grid;gap:20px;grid-template-columns:1fr 1fr}
-.soon{position:relative;overflow:hidden;display:block}
-.soon img{filter:saturate(.85) brightness(.92);transform:scale(1.12)}
-.soon::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,17,15,.05),rgba(20,17,15,.35))}
-.soon b{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f6f1e9;font-weight:400;text-align:center;gap:2px}
-.soon b .q{font-family:Amiri,"Geeza Pro",serif;font-size:clamp(26px,4vw,40px)}
-.soon b .c{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.3em;font-size:12px;text-transform:uppercase;opacity:.85}
-.tease .body{padding:16px 18px 20px}
-.tease h3{font-family:Amiri,"Geeza Pro",serif;font-size:30px;font-weight:400;margin:2px 0 4px;line-height:1.2}
-.tease h3 .en{font-family:"Cormorant Garamond",Georgia,serif}
-.tease p{margin:0;color:var(--muted);font-size:14px}
-.piece.tease:hover .ph{transform:scale(1.12)}
-@media (max-width:520px){.grid2{gap:12px}.tease h3{font-size:24px}}
-</style>
-<section id="collection" class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">مجموعة شِيَم</span><span class="en">The Shiyam Collection</span></p>
-<h2 class="h2"><span class="ar">كَنَف أولًا، والباقي قريبًا</span><span class="en">Kanaf first, the rest soon</span></h2>
-<article class="feat piece">
-<img loading="lazy" decoding="async" class="ph" src="img/k03-camel.jpg" alt="Kanaf in Wabar">
-<div class="body">
-<div class="code">K-03 · <span class="ar">القطعة الأولى</span><span class="en sans">The first piece</span></div>
-<h3><span class="ar">كَنَف</span><span class="en">Kanaf</span></h3>
-<p class="d ar">صخمة الشتاء. ألوان دافية لليالي البر والكشتات وسفرات الشتاء.</p>
-<p class="d en">The winter waistcoat. Warm tones for cool desert nights, camping season and winter travel.</p>
-<div class="sw3"><span><i style="background:#b8926a"></i><span class="ar">وبر</span><span class="en">Wabar</span></span><span><i style="background:#4a3226"></i><span class="ar">بُن</span><span class="en">Bunn</span></span><span><i style="background:#ece6da"></i><span class="ar">صدف</span><span class="en">Sadaf</span></span></div>
-<ul class="ar"><li>ياقة فرو شيرلينغ</li><li>تنلبس فوق الثوب أو التريكو</li><li>توصلك في البوكس الرملي</li></ul>
-<ul class="en sans"><li>Shearling collar</li><li>Layers over a thobe or knitwear</li><li>Arrives in the sand box</li></ul>
-<p class="price"><span class="ar">السعر يُعلن قريبًا</span><span class="en sans">Price announced soon</span></p>
-<a class="ord" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب كَنَف مسبقًا</span><span class="en">Pre-order Kanaf</span></a>
-<div class="detail"><img loading="lazy" decoding="async" src="img/k03-shearling.jpg" alt="Shearling detail"><span class="ar">تفاصيل شيرلينغ ناعمة تعطي دفا حقيقي.</span><span class="en sans">Soft shearling details for real warmth.</span></div>
-</div>
-</article>
-<div class="grid2">
-<article class="piece tease">
-<span class="soon"><img loading="lazy" decoding="async" class="ph" src="img/soon-k01-charcoal.jpg" alt="Samt, coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-<div class="body"><div class="code">K-01</div><h3><span class="ar">سَمْت</span><span class="en">Samt</span></h3><p class="ar">تُكشف قريبًا.</p><p class="en sans">Revealed soon.</p></div>
-</article>
-<article class="piece tease">
-<span class="soon"><img loading="lazy" decoding="async" class="ph" src="img/soon-k02-burgundy.jpg" alt="Shahm, coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-<div class="body"><div class="code">K-02</div><h3><span class="ar">شَهْم</span><span class="en">Shahm</span></h3><p class="ar">تُكشف قريبًا.</p><p class="en sans">Revealed soon.</p></div>
-</article>
-</div>
+<section class="colours wrapw">
+<p class="ey" data-r><span class="ar">الألوان</span><span class="en">Colours</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">ثلاثة ألوان من الشتاء</span><span class="en">Three winter colours</span></h2>
+<div class="strip3"><figure data-r="img" style="--d:0.0s"><img loading="lazy" src="img/c-wabar.jpg" alt="Kanaf in Wabar"><figcaption><b><span class="ar">وبر</span><span class="en">Wabar</span></b></figcaption></figure><figure data-r="img" style="--d:0.12s"><img loading="lazy" src="img/c-bunn.jpg" alt="Kanaf in Bunn"><figcaption><b><span class="ar">بُن</span><span class="en">Bunn</span></b></figcaption></figure><figure data-r="img" style="--d:0.24s"><img loading="lazy" src="img/c-sadaf.jpg" alt="Kanaf in Sadaf"><figcaption><b><span class="ar">صدف</span><span class="en">Sadaf</span></b></figcaption></figure></div>
+</section>
+<section class="looks2 wrapw">
+<figure data-r="img"><img loading="lazy" src="img/look-saihat.jpg" alt="Kanaf in Wabar on the Saihat corniche"><figcaption><span class="ar">وبر · كورنيش سيهات</span><span class="en">Wabar · Saihat corniche</span></figcaption></figure>
+<figure data-r="img" style="--d:.15s"><img loading="lazy" src="img/look-prague.jpg" alt="Kanaf in Bunn in Prague"><figcaption><span class="ar">بُن · براغ</span><span class="en">Bunn · Prague</span></figcaption></figure>
+</section>
+</section>
+<section class="view" data-view="collection" hidden>
+<div class="phead"><p class="ey" data-r><span class="ar">المجموعة</span><span class="en">The collection</span></p><h1 data-r style="--d:.1s"><span class="ar">شِيَم</span><span class="en">Shiyam</span></h1><p class="lead" data-r style="--d:.2s"><span class="ar">ثلاث قطع، كل قطعة شيمة. نبدأ بكَنَف، والباقي قريبًا.</span><span class="en">Three pieces, each one a trait. We start with Kanaf; the rest is coming soon.</span></p></div>
+<section class="cgrid wrapw">
+<a class="ccard" href="#kanaf" data-go="kanaf" data-r="img"><span class="cimg"><img loading="lazy" src="img/k03-camel.jpg" alt="Kanaf"></span><span class="cbody"><span class="code">K-03</span><span class="cn"><span class="ar">كَنَف</span><span class="en">Kanaf</span></span><span class="cs"><span class="ar">متاحة للطلب المسبق</span><span class="en">Open for pre-order</span></span></span></a>
+<div class="ccard soon" data-r="img"><span class="cimg"><img loading="lazy" src="img/soon-k01-charcoal.jpg" alt="Samt"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></span><span class="cbody"><span class="code">K-01</span><span class="cn"><span class="ar">سَمْت</span><span class="en">Samt</span></span><span class="cs"><span class="ar">تُكشف قريبًا</span><span class="en">Revealed soon</span></span></span></div>
+<div class="ccard soon" data-r="img"><span class="cimg"><img loading="lazy" src="img/soon-k02-burgundy.jpg" alt="Shahm"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></span><span class="cbody"><span class="code">K-02</span><span class="cn"><span class="ar">شَهْم</span><span class="en">Shahm</span></span><span class="cs"><span class="ar">تُكشف قريبًا</span><span class="en">Revealed soon</span></span></span></div>
+</section>
+<section class="nine wrapw">
+<p class="ey" data-r><span class="ar">تسعة ألوان</span><span class="en">Nine colours</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">ألوان من بيئتنا</span><span class="en">Colours from home</span></h2>
+<div class="nrow" data-r><span class="nl"><span class="ar">كَنَف</span><span class="en">Kanaf</span></span><span class="dots"><i style="background:#ece6da"></i><i style="background:#4a3226"></i><i style="background:#b8926a"></i></span><span class="nn"><span class="ar">صدف · بُن · وبر</span><span class="en">Sadaf · Bunn · Wabar</span></span></div>
+<div class="nrow soonrow" data-r style="--d:.1s"><span class="nl"><span class="ar">سَمْت</span><span class="en">Samt</span></span><span class="dots"><i></i><i></i><i></i></span><span class="nn"><span class="ar">دخون · لؤلؤ · سدر</span><span class="en">Dukhoon · Lulu · Sidr</span></span><em><span class="ar">قريبًا</span><span class="en">Soon</span></em></div>
+<div class="nrow soonrow" data-r style="--d:.2s"><span class="nl"><span class="ar">شَهْم</span><span class="en">Shahm</span></span><span class="dots"><i></i><i></i><i></i></span><span class="nn"><span class="ar">عقيق · سعف · شفق</span><span class="en">Aqeeq · Saaf · Shafaq</span></span><em><span class="ar">قريبًا</span><span class="en">Soon</span></em></div>
+</section>
+<section class="lookb wrapw">
+<p class="ey" data-r><span class="ar">لوك بوك</span><span class="en">Lookbook</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">من الشرقية إلى العالم</span><span class="en">From the Eastern Province to the world</span></h2>
+<div class="lgrid">
+<figure data-r="img"><img loading="lazy" src="img/look-saihat.jpg" alt="Kanaf in Wabar, Saihat"></figure>
+<figure data-r="img" style="--d:.1s"><img loading="lazy" src="img/look-prague.jpg" alt="Kanaf in Bunn, Prague"></figure>
+<figure class="soon" data-r="img" style="--d:.2s"><img loading="lazy" src="img/soon-look-tarout.jpg" alt="Coming soon"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></figure>
+<figure class="soon" data-r="img"><img loading="lazy" src="img/soon-look-khobar.jpg" alt="Coming soon"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></figure>
+<figure class="soon" data-r="img" style="--d:.1s"><img loading="lazy" src="img/soon-look-mayfair.jpg" alt="Coming soon"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></figure>
+<figure class="soon" data-r="img" style="--d:.2s"><img loading="lazy" src="img/soon-look-paris.jpg" alt="Coming soon"><b class="sb"><span class="q"><span class="ar">قريبًا</span><span class="en">Coming soon</span></span></b></figure>
 </div>
 </section>
-
-<style>
-.crow{margin:0 0 30px}
-.crow h3{font-size:21px;font-weight:400;margin:0 0 10px;display:flex;align-items:baseline;gap:10px}
-.crow h3 small{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12px;color:var(--muted);letter-spacing:.15em}
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.strip figure{margin:0;flex:0 0 72%;max-width:320px;scroll-snap-align:start}
-@media (min-width:780px){.strip figure{flex-basis:300px}}
-.strip img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.strip figcaption{font-size:13px;padding:7px 0 0;color:var(--muted)}
-.strip figcaption b{color:var(--ink);font-weight:600;font-size:15px}
-.crow h3 small.soonlbl{color:var(--gold);letter-spacing:.08em}
-.strip .soon img{transform:scale(1.12)}
-.hint{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12px;color:var(--muted);margin:-18px 0 22px}
-</style>
-<section id="colours" class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">الألوان</span><span class="en">Colours</span></p>
-<h2 class="h2"><span class="ar">ألوان كَنَف</span><span class="en">Kanaf's colours</span></h2>
-<p class="hint"><span class="ar">اسحب يمين ويسار لتشوف ألوان كل قطعة</span><span class="en">Swipe sideways to see each piece's colours</span></p>
-<div class="crow">
-<h3><span class="ar">كَنَف</span><span class="en">Kanaf</span><small>K-03</small></h3>
-<div class="strip">
-<figure><img loading="lazy" decoding="async" src="img/c-sadaf.jpg" alt="Kanaf in Sadaf (ivory)"><figcaption><span class="ar"><b>صدف</b></span><span class="en sans"><b>Sadaf</b> · ivory</span></figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/c-bunn.jpg" alt="Kanaf in Bunn (chocolate)"><figcaption><span class="ar"><b>بُن</b></span><span class="en sans"><b>Bunn</b> · chocolate</span></figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/c-wabar.jpg" alt="Kanaf in Wabar (camel)"><figcaption><span class="ar"><b>وبر</b></span><span class="en sans"><b>Wabar</b> · camel</span></figcaption></figure>
-</div>
-</div>
-<div class="crow">
-<h3><span class="ar">سَمْت</span><span class="en">Samt</span><small class="soonlbl">قريبًا · Coming soon</small><small>K-01</small></h3>
-<div class="strip">
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-dukhoon.jpg" alt="Samt in Dukhoon (charcoal)"></span><figcaption><span class="ar"><b>دخون</b></span><span class="en sans"><b>Dukhoon</b> · charcoal</span></figcaption></figure>
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-lulu.jpg" alt="Samt in Lulu (off-white)"></span><figcaption><span class="ar"><b>لؤلؤ</b></span><span class="en sans"><b>Lulu</b> · off-white</span></figcaption></figure>
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-sidr.jpg" alt="Samt in Sidr (olive)"></span><figcaption><span class="ar"><b>سدر</b></span><span class="en sans"><b>Sidr</b> · olive</span></figcaption></figure>
-</div>
-</div>
-<div class="crow">
-<h3><span class="ar">شَهْم</span><span class="en">Shahm</span><small class="soonlbl">قريبًا · Coming soon</small><small>K-02</small></h3>
-<div class="strip">
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-aqeeq.jpg" alt="Shahm in Aqeeq (burgundy)"></span><figcaption><span class="ar"><b>عقيق</b></span><span class="en sans"><b>Aqeeq</b> · burgundy</span></figcaption></figure>
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-saaf.jpg" alt="Shahm in Saaf (emerald)"></span><figcaption><span class="ar"><b>سعف</b></span><span class="en sans"><b>Saaf</b> · emerald</span></figcaption></figure>
-<figure><span class="soon"><img loading="lazy" decoding="async" src="img/soon-c-shafaq.jpg" alt="Shahm in Shafaq (aubergine)"></span><figcaption><span class="ar"><b>شفق</b></span><span class="en sans"><b>Shafaq</b> · aubergine</span></figcaption></figure>
-</div>
-</div>
+</section>
+<section class="view" data-view="story" hidden>
+<div class="phead"><p class="ey" data-r><span class="ar">قصتنا</span><span class="en">Our story</span></p><h1 data-r style="--d:.1s"><span class="ar">كشيد</span><span class="en">Kasheed</span></h1><p class="lead" data-r style="--d:.2s"><span class="ar">من الشرقية إلى العالم.</span><span class="en">From the Eastern Province to the world.</span></p></div>
+<section class="split wrapw">
+<div class="img" data-r="img"><img loading="lazy" src="img/look-prague.jpg" alt="Kanaf in Prague"></div>
+<div class="tx">
+<p class="ey" data-r><span class="ar">من نحن</span><span class="en">Who we are</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">أصالة بروح عصرية</span><span class="en">Heritage with a modern spirit</span></h2>
+<p data-r style="--d:.2s"><span class="ar">علامة سعودية راقية تستلهم جمال تراثنا وثراء ألوان بيئتنا، لنقدّم قطعًا تحمل بصمة عصرية بروح أصيلة.</span><span class="en">A refined Saudi brand inspired by the beauty of our heritage and the rich colours of our environment. We create pieces that blend timeless authenticity with a modern spirit.</span></p>
+<p data-r style="--d:.3s"><span class="ar">نؤمن أن الأناقة تفاصيل، لذلك نصمّم كل قطعة لتكون لمسة مميزة تكمّل حضورك وتعبّر عنك بثقة وذوق.</span><span class="en">We believe elegance is in the details, so each piece is designed to complete your presence and express confidence and taste.</span></p>
 </div>
 </section>
-
-<style>
-.look{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
-@media (min-width:780px){.look{grid-template-columns:repeat(3,1fr)}}
-.look img{width:100%;aspect-ratio:4/5;object-fit:cover}
-</style>
-<section class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">لوك بوك</span><span class="en">Lookbook</span></p>
-<h2 class="h2"><span class="ar">من الشرقية إلى العالم</span><span class="en">From the Eastern Province to the world</span></h2>
-<div class="look">
-<img loading="lazy" decoding="async" src="img/look-saihat.jpg" alt="Kanaf in Wabar on the Saihat corniche">
-<img loading="lazy" decoding="async" src="img/look-prague.jpg" alt="Kanaf in Bunn on the Charles Bridge, Prague">
-<span class="soon"><img loading="lazy" decoding="async" src="img/soon-look-tarout.jpg" alt="Coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-<span class="soon"><img loading="lazy" decoding="async" src="img/soon-look-khobar.jpg" alt="Coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-<span class="soon"><img loading="lazy" decoding="async" src="img/soon-look-mayfair.jpg" alt="Coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-<span class="soon"><img loading="lazy" decoding="async" src="img/soon-look-paris.jpg" alt="Coming soon"><b><span class="q">قريبًا</span><span class="c">Coming soon</span></b></span>
-</div>
+<section class="split rev wrapw">
+<div class="img" data-r="img"><img loading="lazy" src="img/k03-shearling.jpg" alt="Shearling detail"></div>
+<div class="tx">
+<p class="ey" data-r><span class="ar">الفكرة</span><span class="en">The idea</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">إرث بتفصيل حاد</span><span class="en">Heritage, cut sharp</span></h2>
+<p data-r style="--d:.2s"><span class="ar">كشيد بدأ من فكرة بسيطة: الصخمة هي القطعة اللي ترفع الثوب والقميص بنفس الوقت. أخذنا الشكل الكلاسيكي وأضفنا له تفاصيل تشبهنا، من نقشة مأخوذة من شعارنا إلى ألوان من نخيل القطيف وساحل الخليج وجلسات المجلس.</span><span class="en">Kasheed started from a simple idea: the waistcoat is the one piece that dresses up a thobe and a shirt alike. We took that classic shape and gave it details that belong here, from a pattern drawn from our own mark to colours taken from the palm farms of Qatif, the Gulf coast and evening majlis.</span></p>
+<p data-r style="--d:.3s"><span class="ar">كل قطعة تتفصّل من رسومات خياط كاملة، تنراجع مقاس بمقاس، وتنتهي بتفاصيل ما تنتبه لها إلا من قريب.</span><span class="en">Every piece is cut from full tailor drawings, checked size by size, and finished with details you only notice up close.</span></p>
 </div>
 </section>
-
-<style>
-.boxes{display:grid;gap:16px;grid-template-columns:1fr}
-@media (min-width:780px){.boxes{grid-template-columns:repeat(3,1fr)}}
-.boxes figure{margin:0;background:var(--card);border:1px solid var(--line)}
-.boxes img{width:100%;aspect-ratio:1/1;object-fit:cover}
-.boxes figcaption{padding:14px 16px;font-size:14px;color:var(--muted)}
-.boxes figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
-</style>
-<section class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">البوكس</span><span class="en">The box</span></p>
-<h2 class="h2"><span class="ar">جاهزة كهدية، وتستاهل تنحفظ</span><span class="en">Ready to give, worth keeping</span></h2>
-<div class="boxes">
-<figure><img loading="lazy" decoding="async" src="img/box-noir.jpg" alt="Noir box"><figcaption><span class="ar"><b>البوكس الأسود · سَمْت</b>بوكس صلب بغطاء مغناطيسي، مع بطاقة تعريف وكرت شكر.</span><span class="en sans"><b>Noir box · Samt</b>Rigid magnetic-lid box with hang tag and thank-you card.</span></figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/box-burgundy.jpg" alt="Burgundy box"><figcaption><span class="ar"><b>البوكس العنابي · شَهْم</b>بلون القطعة، مناسب لهدايا الأعراس والعيد.</span><span class="en sans"><b>Burgundy box · Shahm</b>Matched to the piece, made for weddings and Eid gifts.</span></figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/box-sand.jpg" alt="Sand box"><figcaption><span class="ar"><b>البوكس الرملي · كَنَف</b>يجي معه كيس تسوّق بنفس اللون.</span><span class="en sans"><b>Sand box · Kanaf</b>Comes with a matching shopping bag.</span></figcaption></figure>
-</div>
+<section class="boxes3 wrapw">
+<p class="ey" data-r><span class="ar">البوكس</span><span class="en">The box</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">لكل قطعة بوكسها</span><span class="en">Each piece, its own box</span></h2>
+<div class="bgrid">
+<figure data-r="img"><img loading="lazy" src="img/box-sand.jpg" alt="Sand box"><figcaption><b><span class="ar">البوكس الرملي · كَنَف</span><span class="en">Sand box · Kanaf</span></b><span class="ar">يجي معه كيس تسوّق بنفس اللون.</span><span class="en">Comes with a matching shopping bag.</span></figcaption></figure>
+<figure data-r="img" style="--d:.1s"><img loading="lazy" src="img/box-noir.jpg" alt="Noir box"><figcaption><b><span class="ar">البوكس الأسود · سَمْت</span><span class="en">Noir box · Samt</span></b><span class="ar">قريبًا</span><span class="en">Coming soon</span></figcaption></figure>
+<figure data-r="img" style="--d:.2s"><img loading="lazy" src="img/box-burgundy.jpg" alt="Burgundy box"><figcaption><b><span class="ar">البوكس العنابي · شَهْم</span><span class="en">Burgundy box · Shahm</span></b><span class="ar">قريبًا</span><span class="en">Coming soon</span></figcaption></figure>
 </div>
 </section>
-
-<style>
-.tbl{width:100%;border-collapse:collapse;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:15px;background:var(--card);border:1px solid var(--line)}
-.tbl th,.tbl td{padding:12px 14px;text-align:start;border-bottom:1px solid var(--line)}
-.tbl th{font-weight:600;color:var(--muted);font-size:13px}
-.note{font-size:14px;color:var(--muted);margin-top:10px}
-.note a{color:var(--ink)}
-</style>
-<section id="sizes" class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">دليل المقاسات</span><span class="en">Size guide</span></p>
-<h2 class="h2"><span class="ar">اختر مقاسك</span><span class="en">Find your fit</span></h2>
-<table class="tbl">
+</section>
+<section class="view" data-view="order" hidden>
+<div class="phead"><p class="ey" data-r><span class="ar">الطلب</span><span class="en">Ordering</span></p><h1 data-r style="--d:.1s"><span class="ar">كيف تطلب</span><span class="en">How to order</span></h1><p class="lead" data-r style="--d:.2s"><span class="ar">كَنَف متاح للطلب المسبق على الواتساب، وسَمْت وشَهْم قريبًا.</span><span class="en">Kanaf is open for pre-order on WhatsApp. Samt and Shahm are coming soon.</span></p></div>
+<section class="steps4 wrapw"><div class="step" data-r style="--d:0.0s"><span class="num">1</span><h4><span class="ar">اختر اللون</span><span class="en">Pick the colour</span></h4><p><span class="ar">وبر أو بُن أو صدف.</span><span class="en">Wabar, Bunn or Sadaf.</span></p></div><div class="step" data-r style="--d:0.1s"><span class="num">2</span><h4><span class="ar">اختر المقاس</span><span class="en">Pick your size</span></h4><p><span class="ar">S أو M أو L، والجدول تحت يساعدك.</span><span class="en">S, M or L. The chart below helps.</span></p></div><div class="step" data-r style="--d:0.2s"><span class="num">3</span><h4><span class="ar">أرسلها على الواتساب</span><span class="en">Send it on WhatsApp</span></h4><p><span class="ar">الزر يفتح رسالة جاهزة فيها طلبك.</span><span class="en">The button opens a ready message with your order.</span></p></div><div class="step" data-r style="--d:0.30000000000000004s"><span class="num">4</span><h4><span class="ar">استلم البوكس</span><span class="en">Receive your box</span></h4><p><span class="ar">توصلك في بوكس كشيد الخاص.</span><span class="en">Delivered in its own Kasheed box.</span></p></div></section>
+<div class="cta wrapw" data-r><a class="btn dark" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب كَنَف مسبقًا</span><span class="en">Pre-order Kanaf</span></a><a class="btn line" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF"><span class="ar">استفسار</span><span class="en">Ask a question</span></a></div>
+<section class="sizes wrapw" id="sizes">
+<p class="ey" data-r><span class="ar">دليل المقاسات</span><span class="en">Size guide</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">اختر مقاسك</span><span class="en">Find your fit</span></h2>
+<div class="tblw" data-r style="--d:.2s"><table class="tbl">
 <thead><tr><th><span class="ar">بالإنش</span><span class="en">Inches</span></th><th>S</th><th>M</th><th>L</th></tr></thead>
 <tbody>
 <tr><td><span class="ar">الطول</span><span class="en">Length</span></td><td>26</td><td>27</td><td>28</td></tr>
 <tr><td><span class="ar">الصدر (نص)</span><span class="en">Chest (half)</span></td><td>19.5</td><td>20.5</td><td>21.5</td></tr>
 <tr><td><span class="ar">الخصر (نص)</span><span class="en">Waist (half)</span></td><td>19</td><td>19.5</td><td>21</td></tr>
 <tr><td><span class="ar">الكتف</span><span class="en">Shoulder</span></td><td>15.5</td><td>17</td><td>18</td></tr>
-</tbody>
-</table>
-<p class="note ar">القياس والقطعة مفرودة. محتار بين مقاسين؟ خذ الأكبر لراحة أكثر. تبي مساعدة؟ <a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF">أرسل لنا طولك ووزنك على الواتساب</a> ونقترح لك المقاس.</p>
-<p class="note en sans">Measured flat across the garment. Between sizes? Choose the larger one for a relaxed fit. Need help? <a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF">Send us your height and weight on WhatsApp</a> and we'll suggest a size.</p>
+</tbody></table></div>
+<p class="note" data-r><span class="ar">القياس والقطعة مفرودة. محتار بين مقاسين؟ خذ الأكبر لراحة أكثر. <a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D8%A8%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%83%D9%8E%D9%86%D9%8E%D9%81">اسألنا على الواتساب</a>.</span><span class="en">Measured flat across the garment. Between sizes? Choose the larger for a relaxed fit. <a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D8%A8%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%20%D9%85%D9%82%D8%A7%D8%B3%20%D9%83%D9%8E%D9%86%D9%8E%D9%81">Ask us on WhatsApp</a>.</span></p>
+</section>
+<section class="payship wrapw">
+<div>
+<p class="ey" data-r><span class="ar">طرق الدفع</span><span class="en">Payment</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">ادفع بالطريقة اللي تناسبك</span><span class="en">Pay the way that suits you</span></h2>
+<div class="pays"><div class="pay" data-r style="--d:0.0s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 18 24 8l18 10M9 18v18m10-18v18m10-18v18m10-18v18M6 40h36"/></svg><span><span class="ar">تحويل بنكي</span><span class="en">Bank transfer</span></span></div><div class="pay" data-r style="--d:0.08s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="14" y="5" width="20" height="38" rx="4"/><path d="M21 37h6"/><circle cx="24" cy="20" r="5"/></svg><span><span class="ar">STC Pay</span><span class="en">STC Pay</span></span></div><div class="pay" data-r style="--d:0.16s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="13" width="38" height="22" rx="2"/><circle cx="24" cy="24" r="5"/><path d="M10 18v12M38 18v12"/></svg><span><span class="ar">كاش عند الاستلام</span><span class="en">Cash on delivery</span></span></div><div class="pay" data-r style="--d:0.24s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M27 4 11 27h12l-3 17 17-24H25z"/></svg><span><span class="ar">barq</span><span class="en">barq</span></span></div></div>
+</div>
+<div>
+<p class="ey" data-r><span class="ar">الشحن</span><span class="en">Shipping</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">نوصّل لكل مكان</span><span class="en">We deliver everywhere</span></h2>
+<div class="ships" data-r style="--d:.2s"><span>SMSA Express</span><span>Aramex</span><span><span class="ar">سُبل SPL</span><span class="en">SPL</span></span><span>DHL</span></div>
+<p class="note" data-r><span class="ar">التوصيل داخل السعودية خلال 2-3 أيام عمل بعد تجهيز الطلب. الشحن الدولي متاح.</span><span class="en">Delivery within Saudi Arabia in 2-3 working days after order preparation. International shipping available.</span></p>
 </div>
 </section>
-
-<style>
-.steps{display:grid;gap:16px;grid-template-columns:1fr}
-@media (min-width:780px){.steps{grid-template-columns:repeat(4,1fr)}}
-.step{background:var(--card);border:1px solid var(--line);padding:20px}
-.step .n{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold)}
-.step h4{font-size:19px;font-weight:400;margin:6px 0 4px}
-.step p{margin:0;color:var(--muted);font-size:14px}
-</style>
-<section id="order" class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">طريقة الطلب</span><span class="en">How to order</span></p>
-<h2 class="h2"><span class="ar">أربع خطوات بسيطة</span><span class="en">Four simple steps</span></h2>
-<div class="steps">
-<div class="step"><div class="n">01</div><h4><span class="ar">اختر القطعة</span><span class="en">Choose the piece</span></h4><p class="ar">كَنَف متاح للطلب المسبق، وسَمْت وشَهْم قريبًا.</p><p class="en sans">Kanaf is open for pre-order. Samt and Shahm are coming soon.</p></div>
-<div class="step"><div class="n">02</div><h4><span class="ar">اختر اللون</span><span class="en">Pick the colour</span></h4><p class="ar">وبر أو بُن أو صدف.</p><p class="en sans">Wabar, Bunn or Sadaf.</p></div>
-<div class="step"><div class="n">03</div><h4><span class="ar">أرسلها على الواتساب</span><span class="en">Send it on WhatsApp</span></h4><p class="ar">القطعة واللون والمقاس (S أو M أو L).</p><p class="en sans">Your piece, colour and size (S, M or L).</p></div>
-<div class="step"><div class="n">04</div><h4><span class="ar">استلم البوكس</span><span class="en">Receive your box</span></h4><p class="ar">توصلك في بوكس كشيد الخاص.</p><p class="en sans">Delivered in its own Kasheed box.</p></div>
-</div>
-<div style="margin:26px 0 0;display:flex;gap:10px;flex-wrap:wrap">
-<a class="btn dark" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%B4%D9%8A%D8%AF%0A%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%3A%20%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب الآن على الواتساب</span><span class="en">Order on WhatsApp</span></a>
-<a class="btn line" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF"><span class="ar">استفسار</span><span class="en">Ask a question</span></a>
-</div>
-<p class="note ar">الزرين يفتحون الواتساب برسالة جاهزة: زر الطلب يسألك عن القطعة واللون والمقاس، وزر الاستفسار يفتح رسالة استفسار قصيرة.</p>
-<p class="note en sans">Both open WhatsApp with a ready message: the order button asks for the piece, colour and size, and the question button opens a short enquiry.</p>
-</div>
+<section class="faq wrapw">
+<p class="ey" data-r><span class="ar">أسئلة شائعة</span><span class="en">Questions</span></p>
+<h2 data-r style="--d:.1s"><span class="ar">معلومات تهمك</span><span class="en">Good to know</span></h2>
+<details data-r><summary><span class="ar">كم مدة التوصيل؟</span><span class="en">How long does delivery take?</span><i></i></summary><p><span class="ar">تجهيز الطلب ياخذ عادة من 7 إلى 14 يوم عمل (الجمعة والسبت ما تنحسب). بعدها التوصيل ممكن ياخذ من 2 إلى 3 أيام زيادة حسب المنطقة وشركة الشحن.</span><span class="en">Preparing your order usually takes 7 to 14 working days (Friday and Saturday are not counted). Delivery can then take another 2 to 3 days, depending on your region and the shipping company.</span></p></details><details data-r><summary><span class="ar">هل أقدر أستبدل؟</span><span class="en">Can I exchange?</span><i></i></summary><p><span class="ar">إيه، الاستبدال خلال 3 أيام من الاستلام إذا كان في القطعة خلل أو المقاس ما ناسبك.</span><span class="en">Yes. You can exchange within 3 days of receiving your order if the piece has a defect or the size doesn't fit.</span></p></details><details data-r><summary><span class="ar">هل أقدر أرجّع الطلب؟</span><span class="en">Can I return my order?</span><i></i></summary><p><span class="ar">طلب الإرجاع لازم ينرفع خلال يوم واحد من استلام الطلبية.</span><span class="en">Return requests must be submitted within 1 day of receiving your order.</span></p></details><details data-r><summary><span class="ar">تنلبس فوق الثوب؟</span><span class="en">Can I wear it over a thobe?</span><i></i></summary><p><span class="ar">أكيد. كل قطعة متفصّلة عشان تجلس صح فوق الثوب وفوق القميص.</span><span class="en">Yes. Every piece is cut to sit well over a thobe as well as over a shirt.</span></p></details><details data-r><summary><span class="ar">توصل كهدية؟</span><span class="en">Does it come as a gift?</span><i></i></summary><p><span class="ar">كل طلب يوصل في بوكس صلب بغطاء مغناطيسي بلون القطعة، جاهز للإهداء.</span><span class="en">Every order arrives in a rigid magnetic box matched to the piece, ready to give.</span></p></details>
 </section>
-
-<style>
-.faq details{border-bottom:1px solid var(--line);padding:14px 0}
-.faq summary{cursor:pointer;font-size:18px}
-.faq p{margin:8px 0 0;color:var(--muted);font-size:15px}
-</style>
-<section class="sec faq">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">أسئلة شائعة</span><span class="en">Questions</span></p>
-<h2 class="h2"><span class="ar">معلومات تهمك</span><span class="en">Good to know</span></h2>
-<details><summary><span class="ar">كم مدة التوصيل؟</span><span class="en">How long does delivery take?</span></summary>
-<p class="ar">تجهيز الطلب ياخذ عادة من 7 إلى 14 يوم عمل (الجمعة والسبت ما تنحسب). بعدها التوصيل ممكن ياخذ من 2 إلى 3 أيام زيادة حسب المنطقة وشركة الشحن.</p>
-<p class="en sans">Preparing your order usually takes 7 to 14 working days (Friday and Saturday are not counted). Delivery can then take another 2 to 3 days, depending on your region and the shipping company.</p></details>
-<details><summary><span class="ar">هل أقدر أستبدل؟</span><span class="en">Can I exchange?</span></summary>
-<p class="ar">إيه، الاستبدال خلال 3 أيام من الاستلام إذا كان في القطعة خلل أو المقاس ما ناسبك.</p>
-<p class="en sans">Yes. You can exchange within 3 days of receiving your order if the piece has a defect or the size doesn't fit.</p></details>
-<details><summary><span class="ar">هل أقدر أرجّع الطلب؟</span><span class="en">Can I return my order?</span></summary>
-<p class="ar">طلب الإرجاع لازم ينرفع خلال يوم واحد من استلام الطلبية.</p>
-<p class="en sans">Return requests must be submitted within 1 day of receiving your order.</p></details>
-<details><summary><span class="ar">تنلبس فوق الثوب؟</span><span class="en">Can I wear it over a thobe?</span></summary>
-<p class="ar">أكيد. كل قطعة متفصّلة عشان تجلس صح فوق الثوب وفوق القميص.</p>
-<p class="en sans">Yes. Every piece is cut to sit well over a thobe as well as over a shirt.</p></details>
-<details><summary><span class="ar">توصل كهدية؟</span><span class="en">Does it come as a gift?</span></summary>
-<p class="ar">كل طلب يوصل في بوكس صلب بغطاء مغناطيسي بلون القطعة، جاهز للإهداء.</p>
-<p class="en sans">Every order arrives in a rigid magnetic box matched to the piece, ready to give.</p></details>
-</div>
 </section>
-
-<style>
-.info-grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
-@media (min-width:780px){.info-grid{grid-template-columns:repeat(4,1fr)}}
-.info-item{background:var(--card);border:1px solid var(--line);padding:20px;text-align:center}
-.info-item .icon{font-size:28px;margin-bottom:8px}
-.info-item h4{font-size:15px;font-weight:600;margin:0 0 4px}
-.info-item p{margin:0;color:var(--muted);font-size:13px}
-.ship-grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
-@media (min-width:780px){.ship-grid{grid-template-columns:repeat(4,1fr)}}
-.ship-item{background:var(--card);border:1px solid var(--line);padding:24px;text-align:center;display:flex;align-items:center;justify-content:center;min-height:80px}
-.ship-item span{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:18px;font-weight:700;color:var(--ink)}
-</style>
-<section class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">طرق الدفع</span><span class="en">Payment methods</span></p>
-<h2 class="h2"><span class="ar">ادفع بالطريقة اللي تناسبك</span><span class="en">Pay the way that suits you</span></h2>
-<div class="info-grid">
-<div class="info-item"><div class="icon">🏦</div><h4><span class="ar">تحويل بنكي</span><span class="en sans">Bank transfer</span></h4></div>
-<div class="info-item"><div class="icon" style="font-size:16px;font-weight:700;color:var(--ink)">STC Bank</div><h4><span class="ar">STC Pay</span><span class="en sans">STC Pay</span></h4></div>
-<div class="info-item"><div class="icon">💵</div><h4><span class="ar">كاش عند الاستلام</span><span class="en sans">Cash on delivery</span></h4></div>
-<div class="info-item"><div class="icon">⚡</div><h4><span class="ar">barq</span><span class="en sans">barq</span></h4></div>
-</div>
-</div>
-</section>
-
-<section class="sec">
-<div class="wrap">
-<p class="eyebrow"><span class="ar">الشحن</span><span class="en">Shipping</span></p>
-<h2 class="h2"><span class="ar">نوصّل لكل مكان</span><span class="en">We deliver everywhere</span></h2>
-<div class="ship-grid">
-<div class="ship-item"><span>SMSA Express</span></div>
-<div class="ship-item"><span>Aramex</span></div>
-<div class="ship-item"><span class="ar">سُبل SPL</span><span class="en">SPL</span></div>
-<div class="ship-item"><span>DHL</span></div>
-</div>
-<p class="note ar" style="margin-top:16px">التوصيل داخل السعودية خلال 2-3 أيام عمل بعد تجهيز الطلب. الشحن الدولي متاح.</p>
-<p class="note en sans" style="margin-top:16px">Delivery within Saudi Arabia in 2-3 working days after order preparation. International shipping available.</p>
-</div>
-</section>
-
 </main>
-
-<style>
-.skip{position:absolute;inset-inline-start:8px;top:-60px;background:var(--ink);color:var(--bg);padding:8px 14px;z-index:10;font-family:sans-serif;font-size:14px}
-.skip:focus{top:8px}
-a:focus-visible,label:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-footer{padding:36px 0 44px;border-top:1px solid var(--line);text-align:center;font-size:14px;color:var(--muted)}
-footer img{height:44px;width:auto;margin:0 auto 12px}
-.piece,.strip figure,.look img,.boxes figure,.step{transition:transform .35s ease,box-shadow .35s ease}
-.piece:hover,.boxes figure:hover,.step:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
-.piece{overflow:hidden}.piece .ph{transition:transform .6s ease}.piece:hover .ph{transform:scale(1.04)}
-.strip figure{overflow:hidden}.strip img{transition:transform .6s ease}.strip figure:hover img{transform:scale(1.05)}
-.look img:hover{transform:scale(1.02)}
-.look .soon img:hover{transform:scale(1.12)}
-@media (prefers-reduced-motion: no-preference){
-@supports (animation-timeline: view()){
-.sec .eyebrow,.sec .h2,.story img,.story .txt,.grid3,.crow,.look,.boxes,.tbl,.steps,.faq details,footer .wrap{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
-}
-}
-footer a{color:var(--ink)}
-</style>
-<footer>
-<div class="wrap">
-<img loading="lazy" decoding="async" class="logo-l" src="img/kasheed-logo-brown.png" alt="Kasheed كشيد"><img loading="lazy" decoding="async" class="logo-d" src="img/kasheed-logo-sand.png" alt="Kasheed كشيد">
-<div class="sans" style="direction:ltr"><a href="https://www.instagram.com/kasheed.sa/">Instagram @kasheed.sa</a> · <a href="https://www.tiktok.com/@kasheed.sa">TikTok @kasheed.sa</a> · <a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF">WhatsApp</a></div>
-<div style="margin-top:8px">© <span id="yr">2026</span> · <span class="ar">كشيد · صخمات مفصّلة يدويًا · من الشرقية إلى العالم</span><span class="en sans">KASHEED · Handcrafted waistcoats · From the Eastern Province to the world</span></div>
+<footer class="foot">
+<div class="wrapw">
+<img loading="lazy" class="logo-l" src="img/kasheed-logo-brown.png" alt="Kasheed كشيد"><img loading="lazy" class="logo-d" src="img/kasheed-logo-sand.png" alt="Kasheed كشيد">
+<p class="fl"><span class="ar">من الشرقية إلى العالم</span><span class="en">From the Eastern Province to the world</span></p>
+<nav class="fnav"><a href="#top" data-go="home"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="#kanaf" data-go="kanaf"><span class="ar">كَنَف</span><span class="en">Kanaf</span></a><a href="#collection" data-go="collection"><span class="ar">المجموعة</span><span class="en">Collection</span></a><a href="#story" data-go="story"><span class="ar">قصتنا</span><span class="en">Our story</span></a><a href="#order" data-go="order"><span class="ar">الطلب</span><span class="en">Ordering</span></a></nav>
+<div class="soc"><a href="https://www.instagram.com/kasheed.sa/">Instagram</a><a href="https://www.tiktok.com/@kasheed.sa">TikTok</a><a href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B5%D8%AE%D9%85%D8%A7%D8%AA%20%D9%83%D8%B4%D9%8A%D8%AF">WhatsApp</a></div>
+<p class="cp">© <span id="yr">2026</span> · <span class="ar">كشيد · صخمات مفصّلة يدويًا</span><span class="en">KASHEED · Handcrafted waistcoats</span></p>
 </div>
 </footer>
-<script>
-(function(){
-  var root=document.documentElement, ar=document.getElementById('l-ar'), en=document.getElementById('l-en');
-  var q=new URLSearchParams(location.search).get('lang'), saved=null;
-  try{saved=localStorage.getItem('kasheed-lang')}catch(e){}
-  var pick=q||saved; if(pick==='en'){en.checked=true}else if(pick==='ar'){ar.checked=true}
-  function sync(){var isEn=en.checked;root.lang=isEn?'en':'ar';root.dir=isEn?'ltr':'rtl';
-    try{localStorage.setItem('kasheed-lang',isEn?'en':'ar')}catch(e){}}
-  ar.addEventListener('change',sync);en.addEventListener('change',sync);sync();
-  document.querySelectorAll('.tog label').forEach(function(l){l.tabIndex=0;l.setAttribute('role','button');
-    l.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();l.click()}})});
-  var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
-})();
-</script>
-<script>
-(function(){
-  var bgs=[].slice.call(document.querySelectorAll('.kbg')), chips=[].slice.call(document.querySelectorAll('.kchips button')), ci=1, auto=true;
-  if(!bgs.length||!chips.length) return;
-  function pick(i){ci=i;chips.forEach(function(b,j){b.classList.toggle('on',j===i)});bgs.forEach(function(b){b.style.objectPosition=chips[i].getAttribute('data-p')+'% 50%'})}
-  chips.forEach(function(b,i){b.addEventListener('click',function(){auto=false;pick(i)})});
-  var small=window.matchMedia('(max-width:760px)'), still=window.matchMedia('(prefers-reduced-motion: reduce)');
-  setInterval(function(){if(auto&&small.matches&&!still.matches&&!document.hidden)pick((ci+1)%3)},3400);
-})();
-</script>
+<a class="sticky" id="sticky" href="https://wa.me/966511858997?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D8%B3%D8%A8%D9%82%D9%8B%D8%A7%20%D8%B5%D8%AE%D9%85%D8%A9%20%D9%83%D9%8E%D9%86%D9%8E%D9%81%20K-03%0A%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%3A%20"><span class="ar">اطلب كَنَف مسبقًا</span><span class="en">Pre-order Kanaf</span></a>
+<script src="assets/site.js"></script>
 <!-- Welcome card: shown once to new visitors. Set KASHEED_ENDPOINT below to the Google Apps Script web app URL. -->
 <style>
 .wc-back{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(20,17,15,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s}
