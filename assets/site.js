@@ -102,7 +102,7 @@
     if(name===current){if(sub)scrollToSub(sub);else window.scrollTo({top:0,behavior:still?'auto':'smooth'});return}
     var prev=current?views[current]:null; current=name; mark(name);
     var go2=function(){
-      if(prev){prev.hidden=true;prev.classList.remove('out')}
+      Object.keys(views).forEach(function(k){if(k!==name){views[k].hidden=true;views[k].classList.remove('out')}});
       var v=views[name]; v.hidden=false; v.style.animation='none'; void v.offsetHeight; v.style.animation='';
       window.scrollTo(0,0); watch(v); onScroll(); if(name==='home') heroPos();
       if(sub) setTimeout(function(){scrollToSub(sub)},350);
