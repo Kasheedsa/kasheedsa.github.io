@@ -410,3 +410,5 @@ body:has(#l-ar:checked) h1,body:has(#l-ar:checked) h2{line-height:1.38!important
  .giftb{padding-block:34px 20px}
  .soonband{margin-top:10px;padding-top:60px}
 }
+.ships img[src*="ship-spl"]{max-height:54px}
+@media (max-width:760px){.payship{padding-bottom:40px}}
