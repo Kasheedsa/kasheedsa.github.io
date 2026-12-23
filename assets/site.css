@@ -66,13 +66,14 @@ body.menu-on .burger i:last-child{top:21.5px;transform:rotate(-45deg)}
 body:has(#l-en:checked) .menu{--mx:calc(100% - 46px)}
 body:has(#l-ar:checked) .menu{--mx:46px}
 body.menu-on .menu{clip-path:circle(150% at var(--mx,90%) 40px);visibility:visible}
-.mlinks{display:flex;flex-direction:column;gap:6px}
+.mlinks{display:flex;flex-direction:column;gap:clamp(12px,2.4vh,24px)}
 .mlinks a{display:flex;align-items:baseline;gap:18px;text-decoration:none;font-family:var(--disp);font-size:clamp(38px,9vw,64px);line-height:1.25;opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease),color .3s}
 body:has(#l-en:checked) .mlinks a{font-family:var(--lat)}
 .mlinks .n{font-family:var(--lat);font-size:14px;color:var(--gold);letter-spacing:.2em}
 body.menu-on .mlinks a{opacity:1;transform:none;transition-delay:calc(.25s + var(--i)*.07s)}
 .mlinks a.on{color:var(--gold)}
-.mfoot{display:flex;gap:18px;align-items:center;margin-top:46px;font-size:14px;opacity:0;transition:opacity .6s .6s}
+.mfoot{display:flex;flex-direction:column;align-items:flex-start;gap:26px;margin-top:clamp(40px,7vh,70px);font-size:14px;opacity:0;transition:opacity .6s .6s}
+.msoc{display:flex;gap:24px;padding-top:22px;border-top:1px solid var(--line);align-self:stretch}
 body.menu-on .mfoot{opacity:1}
 
 /* views */
@@ -143,7 +144,7 @@ body.menu-on .mfoot{opacity:1}
 }
 
 /* quote */
-.quote{text-align:center;max-width:720px;margin:0 auto;padding:clamp(80px,14vh,150px) 20px}
+.quote{text-align:center;max-width:720px;margin:0 auto;padding:clamp(56px,9vh,110px) 20px clamp(20px,4vh,50px)}
 .quote h2{font-size:clamp(40px,5vw,64px);line-height:1.2;margin:14px 0 18px}
 .quote p{color:var(--muted);font-size:18px;margin:0}
 .orn{animation:none;width:90px;margin-top:30px}
@@ -310,8 +311,9 @@ body:has(#l-en:checked) .nl{font-family:var(--lat)}
 .pays{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pay{display:flex;align-items:center;gap:14px;padding:18px;border:1px solid var(--line);font-size:15px}
 .pay svg{width:32px;height:32px;color:var(--gold);flex:none}
-.ships{display:flex;flex-wrap:wrap;gap:10px}
-.ships span{padding:14px 20px;border:1px solid var(--line);font-weight:500;font-size:15px}
+.ships{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ships span{display:flex;align-items:center;justify-content:center;height:84px;padding:16px 20px;background:#fff;border:1px solid var(--line)}
+.ships img{max-width:100%;max-height:40px;width:auto;height:auto;object-fit:contain}
 .faq{padding-bottom:clamp(70px,10vh,110px);max-width:900px}
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
@@ -399,3 +401,12 @@ body:has(#l-ar:checked) h1,body:has(#l-ar:checked) h2{line-height:1.38!important
  .pick>div:last-child>.spec{order:10}
 }
 .phead+.split{padding-top:10px}
+
+@media (max-width:760px){
+ .khero{padding-bottom:6px}
+ .quote{padding:34px 20px 6px}
+ .orn{margin-top:22px}
+ .split{padding-block:34px}
+ .giftb{padding-block:34px 20px}
+ .soonband{margin-top:10px;padding-top:60px}
+}
