@@ -9,7 +9,8 @@ Reference for anyone editing the site. Keep copy, colours and policies consisten
   - K-01 Classic (الكلاسيك): Dukhoon دخون (charcoal), Lulu لؤلؤ (off-white), Sidr سدر (olive). Black box.
   - K-02 Vintage (الفينتج): Aqeeq عقيق (burgundy), Saaf سعف (emerald), Shafaq شفق (aubergine). Burgundy box.
   - K-03 Winter (الشتوية): Sadaf صدف (ivory), Bunn بُن (chocolate), Wabar وبر (camel). Sand box.
-- Size chart (inches, S/M/L): length 26/27/28, chest half 19.5/20.5/21.5, waist half 19/19.5/21, shoulder 15.5/17/18.
+- Base size chart (inches, S/M/L): length 26/27/28, chest half 19.5/20.5/21.5, waist half 19/19.5/21, shoulder 15.5/17/18.
+- Kanaf (K-03) size chart, the one shown on the Kanaf page: length 26/27/28, chest half 20.5/21.5/22.5, waist half 20/20.5/22, shoulder 15.5/17/18. One inch wider than the base chart in chest and waist, so it fits over knitwear and a thobe.
 - Prices: announced at launch. No launch date yet.
 - Delivery: order prep 7 to 14 working days (Friday and Saturday not counted), then 2 to 3 days shipping depending on region and carrier.
 - Exchange within 3 days of receipt for a defect or wrong size. Return request within 1 day of receipt.
